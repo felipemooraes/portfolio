@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Felipe Moraes · Portfólio</title>
+<meta name="description" content="Projetos em Java e SQL do curso Técnico em Desenvolvimento de Sistemas (Senac EAD).">
+<style>
+  :root {
+    --fundo: #f7f7f5; --texto: #1d1d1b; --suave: #5c5c57; --linha: #e2e2dc;
+    --cartao: #ffffff; --destaque: #1f6f5c; --etiqueta: #e8f1ee;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fundo: #161615; --texto: #ececea; --suave: #a3a39c; --linha: #2e2e2b;
+      --cartao: #1f1f1d; --destaque: #6cc3a8; --etiqueta: #213530;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--fundo); color: var(--texto);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 980px; margin: 0 auto; padding: 56px 24px 72px; }
+  header { margin-bottom: 40px; }
+  h1 { font-size: 2.2rem; line-height: 1.15; margin: 0 0 8px; letter-spacing: -0.02em; }
+  .sub { color: var(--suave); margin: 0 0 16px; font-size: 1.05rem; }
+  .contato { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 0; padding: 0; list-style: none; }
+  .contato a { color: var(--destaque); text-decoration: none; font-weight: 600; }
+  .contato a:hover { text-decoration: underline; }
+  h2 { font-size: 1.2rem; margin: 40px 0 16px; }
+  .grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .cartao {
+    background: var(--cartao); border: 1px solid var(--linha); border-radius: 12px;
+    padding: 20px; display: flex; flex-direction: column; gap: 10px;
+  }
+  .cartao h3 { margin: 0; font-size: 1.05rem; }
+  .cartao p { margin: 0; color: var(--suave); font-size: 0.95rem; }
+  .cartao img { width: 100%; border-radius: 8px; border: 1px solid var(--linha); }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 6px; }
+  .tags span {
+    background: var(--etiqueta); color: var(--destaque); border-radius: 999px;
+    padding: 2px 10px; font-size: 0.8rem; font-weight: 600;
+  }
+  .cartao a.ver { color: var(--destaque); font-weight: 600; text-decoration: none; font-size: 0.95rem; }
+  .cartao a.ver:hover { text-decoration: underline; }
+  .nota { margin-top: 40px; padding: 16px 20px; border-left: 3px solid var(--destaque); background: var(--cartao); border-radius: 0 8px 8px 0; color: var(--suave); }
+  footer { margin-top: 48px; color: var(--suave); font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Felipe Moraes</h1>
+    <p class="sub">Estudante do curso Técnico em Desenvolvimento de Sistemas (Senac EAD). Projetos em Java e banco de dados MySQL.</p>
+    <ul class="contato">
+      <li><a href="mailto:felipegkmrs@gmail.com">felipegkmrs@gmail.com</a></li>
+      <li><a href="https://github.com/felipemooraes">github.com/felipemooraes</a></li>
+      <li><a href="https://github.com/felipemooraes/portfolio">Código deste portfólio</a></li>
+    </ul>
+  </header>
+
+  <h2>Projetos</h2>
+  <div class="grade">
+    <article class="cartao">
+      <img src="imagens/agenda-gasto-calorico.png" alt="Tela de cálculo de gasto calórico, com os campos preenchidos e o resultado">
+      <h3>Agenda nutricional</h3>
+      <p>Aplicação desktop com menu e três telas: IMC, gasto calórico (Harris-Benedict) e divisão de macronutrientes, com validação dos campos.</p>
+      <a class="ver" href="https://github.com/felipemooraes/portfolio/tree/main/projetos/05-agenda-nutricional-swing">Ver projeto →</a>
+      <div class="tags"><span>Java</span><span>Swing</span><span>NetBeans</span></div>
+    </article>
+    <article class="cartao">
+      <h3>NutriMais: banco de uma clínica de nutrição</h3>
+      <p>Projeto Integrador. Modelo ER com 6 tabelas (clientes, fichas, planos alimentares, consultas, nutricionistas e relatórios), ajustes de esquema e dados de teste.</p>
+      <a class="ver" href="https://github.com/felipemooraes/portfolio/tree/main/projetos/01-nutrimais-banco-de-dados">Ver projeto →</a>
+      <div class="tags"><span>MySQL</span><span>Modelagem ER</span><span>Workbench</span></div>
+    </article>
+    <article class="cartao">
+      <h3>Plataforma de jogos</h3>
+      <p>Banco de uma loja de jogos digitais, com relações N:N (jogo × categoria, usuário × biblioteca) e consultas com JOIN e agregação.</p>
+      <a class="ver" href="https://github.com/felipemooraes/portfolio/tree/main/projetos/02-plataforma-de-jogos-sql">Ver projeto →</a>
+      <div class="tags"><span>MySQL</span><span>JOIN</span><span>N:N</span></div>
+    </article>
+    <article class="cartao">
+      <h3>Cadastro de funcionários</h3>
+      <p>Funcionários assalariados e horistas, com cálculo de pagamento e aumento geral. Classe abstrata, herança e polimorfismo.</p>
+      <a class="ver" href="https://github.com/felipemooraes/portfolio/tree/main/projetos/03-cadastro-funcionarios-java">Ver projeto →</a>
+      <div class="tags"><span>Java</span><span>Herança</span><span>POO</span></div>
+    </article>
+    <article class="cartao">
+      <h3>Cadastro de impostos (PIS e IPI)</h3>
+      <p>Uma interface, duas implementações e uma lista que soma qualquer imposto sem saber qual é. Para criar um imposto novo, basta uma classe nova.</p>
+      <a class="ver" href="https://github.com/felipemooraes/portfolio/tree/main/projetos/04-impostos-pis-ipi-java">Ver projeto →</a>
+      <div class="tags"><span>Java</span><span>Interface</span><span>Polimorfismo</span></div>
+    </article>
+    <article class="cartao">
+      <h3>Agência de viagem</h3>
+      <p>Monta pacotes com hospedagem, transporte e margem de lucro, e registra a venda com conversão de moeda. Composição de classes.</p>
+      <a class="ver" href="https://github.com/felipemooraes/portfolio/tree/main/projetos/06-agencia-de-viagem-java">Ver projeto →</a>
+      <div class="tags"><span>Java</span><span>Composição</span><span>POO</span></div>
+    </article>
+  </div>
+
+  <p class="nota">O código está como foi entregue no curso. No README de cada projeto há uma seção <strong>“O que eu melhoraria hoje”</strong>, com os problemas que encontrei ao revisar.</p>
+
+  <footer>Felipe Moraes · 2026</footer>
+</main>
+</body>
+</html>

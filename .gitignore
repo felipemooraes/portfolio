@@ -1,0 +1,5 @@
+# Saída de compilação do NetBeans/Java
+build/
+dist/
+*.class
+**/nbproject/private/
